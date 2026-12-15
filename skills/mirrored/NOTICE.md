@@ -17,9 +17,9 @@ each mirrored directory stays byte-identical to its upstream.
 
 ## find-skills
 
-- Source: https://github.com/vercel-labs/skills/tree/1682051d48c34f5eb135e6475c1a965dce05e820/skills/find-skills
+- Source: https://github.com/vercel-labs/skills/tree/6b41c00e66d6dae00ee80af147b7b75390435e6a/skills/find-skills
 - License: MIT (see the LICENSE file in https://github.com/vercel-labs/skills)
-- Commit: 1682051d48c34f5eb135e6475c1a965dce05e820
+- Commit: 6b41c00e66d6dae00ee80af147b7b75390435e6a
 
 ## python-test
 
