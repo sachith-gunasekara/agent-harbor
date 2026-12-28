@@ -72,8 +72,8 @@ Use when about to claim work is complete, fixed, or passing, before committing o
 
 Why it is here: Checks the work actually runs before calling it done, instead of assuming.
 
-- Upstream: [obra/superpowers/skills/verification-before-completion](https://github.com/obra/superpowers/tree/b36e0829c6d0140e93cfef2ca599b1b07d4a7797/skills/verification-before-completion)
-- Pinned commit: `b36e0829c6d0140e93cfef2ca599b1b07d4a7797`
+- Upstream: [obra/superpowers/skills/verification-before-completion](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/verification-before-completion)
+- Pinned commit: `522986dabe61efd8bee711a6ffe30df679cf6195`
 - License: MIT
 - Vendored at: [`skills/mirrored/verification-before-completion`](../skills/mirrored/verification-before-completion)
 
