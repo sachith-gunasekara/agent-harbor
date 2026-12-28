@@ -13,7 +13,7 @@
       "tree": "881fc4ac82a25e61a58d332426b5673efe060da0"
     },
     "find-skills": {
-      "commit": "1682051d48c34f5eb135e6475c1a965dce05e820",
+      "commit": "cf40f6eb937e8ec9212250622e95d59b276f6802",
       "homepage": "https://github.com/vercel-labs/skills",
       "license": "MIT",
       "notes": "Finds and installs agent skills, which is squarely this repo's business.",
@@ -21,8 +21,8 @@
       "ref": "main",
       "repo": "vercel-labs/skills",
       "skill": "find-skills",
-      "synced_at": "2026-09-07T08:44:01Z",
-      "tree": "76a98a285cb0434f3d39e1a873823556330e398b"
+      "synced_at": "2026-12-28T16:51:25Z",
+      "tree": "6cb366873ddff7901347c9518a34e9c0a828eaa0"
     },
     "python-test": {
       "commit": "14b1dd8b0a80e26b812a6120b06500d850a5a881",
