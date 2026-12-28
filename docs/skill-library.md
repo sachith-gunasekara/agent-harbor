@@ -35,12 +35,12 @@ Why it is here: Structured idea generation before committing to an approach.
 
 ### `find-skills`
 
-Helps users discover and install agent skills when they ask questions like "how do I do X", "find a skill for X", "is there a skill that can...", or express interest in extending capabilities. This skill should be used when the user is looking for functionality that might exist as an installable skill.
+Helps users discover and install agent skills. Use when the user asks to find or install a skill, or asks whether one exists for a task. Skip ordinary how-to questions that need no new capability.
 
 Why it is here: Finds and installs agent skills, which is squarely this repo's business.
 
-- Upstream: [vercel-labs/skills/skills/find-skills](https://github.com/vercel-labs/skills/tree/1682051d48c34f5eb135e6475c1a965dce05e820/skills/find-skills)
-- Pinned commit: `1682051d48c34f5eb135e6475c1a965dce05e820`
+- Upstream: [vercel-labs/skills/skills/find-skills](https://github.com/vercel-labs/skills/tree/cf40f6eb937e8ec9212250622e95d59b276f6802/skills/find-skills)
+- Pinned commit: `cf40f6eb937e8ec9212250622e95d59b276f6802`
 - License: MIT
 - Vendored at: [`skills/mirrored/find-skills`](../skills/mirrored/find-skills)
 
